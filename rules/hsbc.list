@@ -1,3 +1,5 @@
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.com
 DOMAIN,hsbc.edge.sdk.awswaf.com
+DOMAIN-SUFFIX,launchdarkly.com
+
