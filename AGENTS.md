@@ -4,10 +4,7 @@
 
 ## 文件说明
 
-- `clash-config.yaml`：通用 Clash Meta / Mihomo 配置
-- `clash-config-flclash.yaml`：FlClash 客户端配置
-
-> 除非用户明确要求仅修改某个客户端版本，否则调整通用规则或分组时，应同时检查两份配置是否需要保持同步。
+- `flclash-config.yaml`：FlClash 客户端配置
 
 ## 配置修改规范
 
